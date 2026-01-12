@@ -1,0 +1,41 @@
+<form [formGroup]="registerForm" (ngSubmit)="CreateUser()">
+    <fieldset>
+        <legend>Register User</legend>
+        <div>
+            <label for="username">Enter Username</label>
+            <input type="text" formControlName="username">
+            <div *ngIf="registerForm.get('username')?.invalid && registerForm.get('username')?.touched">
+                Username is Required field
+            </div>
+        </div>
+          <div>
+            <label for="email">Enter Email</label>
+            <input type="text" formControlName="email">
+            <div *ngIf="registerForm.get('email')?.invalid && registerForm.get('email')?.touched">
+               Emial is Required field
+            </div>
+        </div>
+        <div>
+            <label for="password">Enter Password</label>
+            <input type="text" formControlName="password">
+            <div *ngIf="registerForm.get('password')?.invalid && registerForm.get('password')?.touched">
+               Password is Required field
+            </div>
+        </div>
+            <div>
+            <label for="confirmpassword">Enter confirmpassword</label>
+            <input type="text" formControlName="confirmpassword">
+            <div *ngIf="registerForm.get('confirmpassword')?.invalid && registerForm.get('confirmpassword')?.touched">
+               Password is Required field
+            </div>
+        </div>
+          <div>
+            <label for="mobileno">Enter Mobile NO</label>
+            <input type="number" formControlName="mobileno">
+            <div *ngIf="registerForm.get('mobileno')?.invalid && registerForm.get('mobileno')?.touched">
+               Password is Required field
+            </div>
+        </div>
+        <button type="submit">CreateUser</button>
+    </fieldset>
+</form>

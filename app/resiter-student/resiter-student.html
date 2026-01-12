@@ -1,0 +1,62 @@
+<form [formGroup]="registerStud" (ngSubmit)="submit()">
+    <fieldset>
+        <legend>Register Student</legend>
+        <div>
+            <label for="username">Enter Username</label>
+            <input type="text" formControlName="username">
+            <div *ngIf="registerStud.get('username')?.invalid && registerStud.get('username')?.touched">
+                Username is Required field
+            </div>
+        </div>
+          <div>
+            <label for="email">Enter Email</label>
+            <input type="text" formControlName="email">
+            <div *ngIf="registerStud.get('email')?.invalid && registerStud.get('email')?.touched">
+               Email is Required field
+            </div>
+        </div>
+ 
+        <div>
+            <label for="password">Enter Password</label>
+            <input type="text" formControlName="password">
+            <div *ngIf="registerStud.get('password')?.invalid && registerStud.get('password')?.touched">
+               Password is Required field
+            </div>
+        </div>
+ 
+        <div>
+            <label for="confirmpassword">Enter confirmpassword</label>
+            <input type="text" formControlName="confirmpassword">
+            <div *ngIf="registerStud.get('confirmpassword')?.invalid && registerStud.get('confirmpassword')?.touched">
+               Password is Required field
+            </div>
+        </div>
+ 
+        <div>
+            <label for="mobileno">Enter Mobile NO</label>
+            <input type="number" formControlName="mobileno">
+            <div *ngIf="registerStud.get('mobileno')?.invalid && registerStud.get('mobileno')?.touched">
+               Mobile Number is Required field
+            </div>
+        </div>
+ 
+ <!-- <div formArrayName="studskills">
+        <div *ngFor="let s of studskills.controls; let i=index">
+            <input formControlName="i">
+            <button type="button" (click)="removeSkills(i)">Add Skill</button>
+        </div>
+</div> -->
+ 
+<!-- <div>
+<label>Enter Skills:</label>
+    <input type="text" formControlName="skillInput">
+    <button type="button" (click)="addSkills()">Add Skill </button>
+    <button type="button" (click)="getSkills()">Get Skill </button>
+</div> -->
+ 
+ 
+        <button type="submit" >CreateStudent</button>
+    </fieldset>
+</form>
+ 
+ 

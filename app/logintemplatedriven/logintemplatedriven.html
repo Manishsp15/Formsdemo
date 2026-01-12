@@ -1,0 +1,13 @@
+<p>logintemplatedriven works!</p>
+<form #login="ngForm" (ngSubmit)="submitdata(login)" >
+    <fieldset>
+        <legend>Login Form</legend>
+        <label for="username">Enter Username</label>
+        <input type="text" name ="username" id="username" ngModel required>
+        <br>
+        <label for="Password">Enter Password</label>
+        <input type="password" name ="password" ngModel  minLength="6" required>
+        <br>
+        <button type="submit">Login</button>
+    </fieldset>
+</form>
